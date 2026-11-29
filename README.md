@@ -1,25 +1,34 @@
-<h1 align="center">Hi 👋, I'm Américo Lucas Vilefort</h1>
-<h3 align="center">Data Analyst Intern @ Radio Memory | Information Systems Student @ UFVJM</h3>
+# Américo Vilefort
 
-<p align="center">
-Information Systems student with a multidisciplinary profile combining strong analytical skills with agile systemic problem-solving. Practical experience in AWS architecture (Lambda, Glue, Athena, S3), operations support, and workflow optimization. Specialized in Python and SQL for building ETL pipelines and dashboards, as well as investigating anomalies and addressing technical root causes. Focused on improving user experience through technology.
-</p>
+**Engenharia de Dados** · AWS · Apache Iceberg & Lakehouse · Python, PySpark & SQL
 
-- 🔭 **Featured Project:** [Energias em Batalha (TCG Game)](https://github.com/AmericoLV/Energias-em-Batalha)
-- 🌱 **Currently learning:** Advanced AWS Architecture, PySpark, and Data Engineering workflows.
-- 💬 **Ask me about:** Python, SQL, ETL Pipelines, AWS, and Game Dev (Unity/C#).
-- 📫 **How to reach me:** americolucas2000@gmail.com
-- 📄 **Know about my experiences:** [LinkedIn Profile](https://www.linkedin.com/in/americo-vilefort/)
+Estagiário em Engenharia e Análise de Dados na Radio Memory · Graduando em Sistemas de Informação pela UFVJM (conclusão em julho de 2027) · Belo Horizonte, MG
 
-<br>
+[LinkedIn](https://www.linkedin.com/in/americo-vilefort/) · [E-mail](mailto:americolucas2000@gmail.com)
 
-### Connect:
-<a href="https://linkedin.com/in/americo-vilefort/" target="blank"><img align="left" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="americo-vilefort/" height="30" width="40" /></a>
+---
 
-<br><br>
+Desenvolvo e mantenho pipelines de dados que rodam em produção todos os dias na AWS: ETL serverless com AWS Lambda, processamento em lote com AWS Glue e um lakehouse em Apache Iceberg sobre o Amazon S3, consultado pelo Amazon Athena.
 
-### Languages and Tools:
+Trato pipeline de dados como software: código orientado a objetos, testes automatizados, versionamento com Git, validação da qualidade dos dados após cada carga e plano de rollback antes de cada publicação.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,py,mysql,postgres,linux,docker,sqlite,js,html,css,nodejs,java,cpp,cs,git,unity,figma&perline=9" alt="My Skills" />
-</p>
+## Tecnologias
+
+| Área | Ferramentas |
+| --- | --- |
+| Linguagens | Python (pandas, PyArrow, PySpark e AWS SDK for pandas) e SQL |
+| AWS | Lambda, Glue, Athena, S3, CloudWatch, QuickSight e DynamoDB |
+| Engenharia de dados | Apache Iceberg, arquitetura lakehouse, ETL, cargas incrementais com MERGE, qualidade de dados e modelagem de dados |
+| Bancos de dados | PostgreSQL, MySQL e SQL Server |
+| Ferramentas e práticas | Git, GitHub, Power BI, testes automatizados (TDD), Scrum e Kanban |
+| Outros | C#, Java, JavaScript e Unity |
+
+## Projetos
+
+| Projeto | Descrição | Tecnologias |
+| --- | --- | --- |
+| [Energias em Batalha](https://github.com/AmericoLV/Energias-em-Batalha) | Jogo de cartas educativo sobre consumo de energia, com oponente controlado por IA e três níveis de dificuldade | C# e Unity |
+| [Oficina MTS](https://github.com/AmericoLV/Oficina-MTS) | Sistema de console para gestão de uma oficina mecânica: agendamentos, ordens de serviço, estoque, vendas e persistência em JSON | Java, Maven e Gson |
+| [Redes de Computadores II](https://github.com/AmericoLV/Trabalho-redes-2) | Programas cliente-servidor em TCP e UDP: validação de mensagens, eco UDP, chat entre dois clientes e servidor de hora com log | Python, sockets e threads |
+
+Os pipelines que desenvolvo no trabalho ficam em repositórios privados.
