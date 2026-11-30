@@ -23,11 +23,4 @@ Trato pipeline de dados como software: código orientado a objetos, testes autom
 | Ferramentas e práticas | Git, GitHub, Power BI, testes automatizados (TDD), Scrum e Kanban |
 | Outros | C#, Java, JavaScript e Unity |
 
-## Projetos
-
-| Projeto | Descrição | Tecnologias |
-| --- | --- | --- |
-| [Energias em Batalha](https://github.com/AmericoLV/Energias-em-Batalha) | Jogo de cartas educativo sobre consumo de energia, com oponente controlado por IA e três níveis de dificuldade | C# e Unity |
-| [Oficina MTS](https://github.com/AmericoLV/Oficina-MTS) | Sistema de console para gestão de uma oficina mecânica: agendamentos, ordens de serviço, estoque, vendas e persistência em JSON | Java, Maven e Gson |
-| [Redes de Computadores II](https://github.com/AmericoLV/Trabalho-redes-2) | Programas cliente-servidor em TCP e UDP: validação de mensagens, eco UDP, chat entre dois clientes e servidor de hora com log | Python, sockets e threads |
 
