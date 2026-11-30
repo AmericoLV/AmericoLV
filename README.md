@@ -31,4 +31,3 @@ Trato pipeline de dados como software: código orientado a objetos, testes autom
 | [Oficina MTS](https://github.com/AmericoLV/Oficina-MTS) | Sistema de console para gestão de uma oficina mecânica: agendamentos, ordens de serviço, estoque, vendas e persistência em JSON | Java, Maven e Gson |
 | [Redes de Computadores II](https://github.com/AmericoLV/Trabalho-redes-2) | Programas cliente-servidor em TCP e UDP: validação de mensagens, eco UDP, chat entre dois clientes e servidor de hora com log | Python, sockets e threads |
 
-Os pipelines que desenvolvo no trabalho ficam em repositórios privados.
