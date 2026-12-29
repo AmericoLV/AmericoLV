@@ -41,6 +41,6 @@ No TCC, com os dados abertos do CNPJ:
 
 ## In English
 
-Data engineering and analytics intern at Radio Memory and Information Systems student at UFVJM, Brazil (graduating in July 2027). I build and maintain data pipelines that run in production every day on AWS: serverless ETL with AWS Lambda, batch jobs with AWS Glue and an Apache Iceberg lakehouse on Amazon S3, queried with Amazon Athena. Recent results include a full lakehouse load cut from 797 s to 293 s, a historical load cut from 13 to 4 minutes per month of data, and address geocoding with Brazil's CNEFE census data that finds the exact street number for 50% of addresses, against 17% for Nominatim. My undergraduate thesis benchmarks DuckDB on Parquet against PostgreSQL as the data layer for BI dashboards.
+Data engineering and analytics intern at Radio Memory and Information Systems student at UFVJM, Brazil (graduating in July 2027). I build and maintain data pipelines that run in production every day on AWS: serverless ETL with AWS Lambda, batch jobs with AWS Glue and an Apache Iceberg lakehouse on Amazon S3, queried with Amazon Athena. My undergraduate thesis benchmarks DuckDB on Parquet against PostgreSQL as the data layer for BI dashboards.
 
 
