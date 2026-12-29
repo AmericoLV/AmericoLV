@@ -14,11 +14,6 @@ Trato pipeline de dados como software: código orientado a objetos, testes autom
 
 ## Resultados
 
-Na Radio Memory (o código é da empresa e fica em repositórios privados):
-
-- **Carga completa do lakehouse 2,7 vezes mais rápida.** Numa AWS Lambda, a carga levava 797 s, perto do limite de 900 s, e uma das tabelas falhava por tempo esgotado no catálogo do AWS Glue. Com a gravação das tabelas em paralelo e novas tentativas com espera crescente, ela passou a 293 s, sem nenhuma linha duplicada.
-- **Carga 3,3 vezes mais rápida.** Um mês de dados de um cliente com 3,6 milhões de documentos levava 13 min, 85% do tempo numa única consulta ao MySQL. Com leituras pela chave primária e o cruzamento dos dados na memória, o mês passou a 4 min, com o mesmo resultado da consulta antiga.
-- **Geolocalização mais precisa ** Pus em produção a geolocalização dos endereços pela base CNEFE, do IBGE. Numa amostra de 150 endereços, ela achou o número exato em 50% deles, contra 17% do Nominatim (OpenStreetMap), com erro mediano de 79 m, contra 252 m.
 
 No TCC, com os dados abertos do CNPJ:
 
