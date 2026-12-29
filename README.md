@@ -8,16 +8,13 @@ Estagiário em Engenharia e Análise de Dados na Radio Memory · Graduando em Si
 
 ---
 
-Desenvolvo e mantenho pipelines de dados que rodam em produção todos os dias na AWS: ETL serverless com AWS Lambda, processamento em lote com AWS Glue e um lakehouse em Apache Iceberg sobre o Amazon S3, consultado pelo Amazon Athena.
+Desenvolvo e mantenho pipelines de dados que rodam em produção todos os dias na AWS: ETL serverless com AWS Lambda, processamento em lote com AWS Glue e um lakehouse em Apache Iceberg sobre o Amazon S3, consultado pelo Amazon Athena. No dia a dia, isso inclui cargas incrementais e históricas com MERGE, ajustes de desempenho para cada carga terminar dentro do tempo da AWS Lambda e geolocalização de endereços com dados abertos do IBGE.
 
 Trato pipeline de dados como software: código orientado a objetos, testes automatizados, versionamento com Git, validação da qualidade dos dados após cada carga e plano de rollback antes de cada publicação.
 
-## Resultados
+## Resultado do TCC
 
-
-No TCC, com os dados abertos do CNPJ:
-
-- **DuckDB com Parquet contra PostgreSQL, com a mesma memória e o mesmo paralelismo.** A quente, as 25 consultas de um painel somaram 4,9 s no DuckDB e 27,6 s no PostgreSQL. A frio, somaram 6,0 s e 69,8 s. Os dados ocuparam 0,39 GB no DuckDB e 1,64 GB no PostgreSQL. O PostgreSQL foi mais rápido em 6 consultas a quente, as buscas pontuais e as listas com filtros muito seletivos, graças aos índices.
+Comparei o DuckDB lendo Apache Parquet com o PostgreSQL nos dados abertos do CNPJ, com a mesma memória e o mesmo paralelismo nos dois bancos. A quente, as 25 consultas de um painel somaram 4,9 s no DuckDB e 27,6 s no PostgreSQL. A frio, somaram 6,0 s e 69,8 s. Os dados ocuparam 0,39 GB no DuckDB e 1,64 GB no PostgreSQL. O PostgreSQL foi mais rápido em 6 consultas a quente, as buscas pontuais e as listas com filtros muito seletivos, graças aos índices.
 
 ## Projetos em destaque
 
@@ -41,6 +38,6 @@ No TCC, com os dados abertos do CNPJ:
 
 ## In English
 
-Data engineering and analytics intern at Radio Memory and Information Systems student at UFVJM, Brazil (graduating in July 2027). I build and maintain data pipelines that run in production every day on AWS: serverless ETL with AWS Lambda, batch jobs with AWS Glue and an Apache Iceberg lakehouse on Amazon S3, queried with Amazon Athena. My undergraduate thesis benchmarks DuckDB on Parquet against PostgreSQL as the data layer for BI dashboards.
+Data engineering and analytics intern at Radio Memory and Information Systems student at UFVJM, Brazil (graduating in July 2027). I build and maintain data pipelines that run in production every day on AWS: serverless ETL with AWS Lambda, batch jobs with AWS Glue and an Apache Iceberg lakehouse on Amazon S3, queried with Amazon Athena. Day to day, this includes incremental and historical loads with MERGE, performance tuning so that each load finishes within the AWS Lambda time limit, and address geocoding with open data from IBGE, Brazil's national statistics institute. My undergraduate thesis benchmarks DuckDB on Parquet against PostgreSQL as the data layer for BI dashboards.
 
 
