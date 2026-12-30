@@ -30,11 +30,11 @@ Comparei o DuckDB lendo Apache Parquet com o PostgreSQL nos dados abertos do CNP
 | Área | Ferramentas |
 | --- | --- |
 | Linguagens | Python (pandas, PyArrow, PySpark e AWS SDK for pandas) e SQL |
-| AWS | Lambda, Glue, Athena, S3, CloudWatch, QuickSight e DynamoDB |
+| AWS | Lambda, Glue, Athena, S3, CloudWatch, API Gateway, QuickSight e DynamoDB |
 | Engenharia de dados | Apache Iceberg, Apache Parquet, arquitetura lakehouse, ETL, cargas incrementais com MERGE, qualidade de dados e modelagem de dados |
 | Bancos de dados | PostgreSQL, DuckDB, MySQL e SQL Server |
 | Ferramentas e práticas | Git, GitHub, GitHub Actions, Power BI, testes automatizados (TDD), Scrum e Kanban |
-| Outros | C#, Java, JavaScript e Unity |
+| Outros | C#, Java, JavaScript, Unity, TypeScript e React |
 
 ## In English
 
