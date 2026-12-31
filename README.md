@@ -12,9 +12,6 @@ Desenvolvo e mantenho pipelines de dados que rodam em produção todos os dias n
 
 Trato pipeline de dados como software: código orientado a objetos, testes automatizados, versionamento com Git, validação da qualidade dos dados após cada carga e plano de rollback antes de cada publicação.
 
-## TCC
-
-Comparei o DuckDB lendo Apache Parquet com o PostgreSQL nos dados abertos do CNPJ, com a mesma memória e o mesmo paralelismo nos dois bancos. A quente, as 25 consultas de um painel somaram 4,9 s no DuckDB e 27,6 s no PostgreSQL. A frio, somaram 6,0 s e 69,8 s. Os dados ocuparam 0,39 GB no DuckDB e 1,64 GB no PostgreSQL. O PostgreSQL foi mais rápido em 6 consultas a quente, as buscas pontuais e as listas com filtros muito seletivos, graças aos índices.
 
 ## Projetos em destaque
 
